@@ -21,7 +21,7 @@ Audit an existing product with real browser evidence, score it with a fixed form
 
 **Every message has the same shape:** the status line → what happened (3 bullets at most) → one next step or one question. Details go in the report, not the chat.
 
-**Questions are choices, never open questions.** Use `AskUserQuestion` when available (otherwise a short numbered list). Mark one option `(Recommended)` and show size, time and risk where relevant. At most two questions before the user sees results. Picking "Recommended" every time must lead to a good outcome.
+**Questions are choices, never open questions.** Use your agent's multiple-choice question tool when it has one (for example `AskUserQuestion` in Claude Code); otherwise use a short numbered list. Mark one option `(Recommended)` and show size, time and risk where relevant. At most two questions before the user sees results. Picking "Recommended" every time must lead to a good outcome.
 
 **User impact first, jargon last.** Write "People on phones can't tap the sign-up button", not "z-index conflict, P1". Put technical terms (P0–P3, IDs, WCAG numbers) in the report and in brackets only.
 
@@ -39,7 +39,7 @@ Audit an existing product with real browser evidence, score it with a fixed form
 
 **Be honest about time.** Give time only for the scan, as a range worked out from the counts (about 1 min per 5 pages for screenshots, 1 min per 8 interactions for motion, 1–2 min per task walked), rounded up. For fixes, give size and risk ("4 small fixes · low risk"), never minutes.
 
-**Batch commands** to keep Claude Code permission prompts to a minimum, and say before a step that will ask for permission.
+**Batch commands** to keep the agent's permission prompts to a minimum, and say before a step that will ask for permission.
 
 ## Core rules & safety
 
@@ -49,6 +49,8 @@ Audit an existing product with real browser evidence, score it with a fixed form
 - **Visual changes are shown before they're applied** (Playbook D samples or before/after screenshots).
 
 ## Reference routing (load only what applies)
+
+This skill follows the open Agent Skills format and works in any agent that can run shell commands (Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Gemini CLI and others). `<skill-dir>` below means the folder that contains this `SKILL.md`.
 
 | File | When |
 |---|---|

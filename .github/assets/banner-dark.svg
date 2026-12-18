@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="app-design-audit: audit, score and fix the UX of an existing web app. Example: score 3 before fixes, 9 after.">
+<rect x="1" y="1" width="998" height="338" rx="22" fill="#161b22" stroke="#30363d"/>
+<text x="48" y="86" font-size="16" fill="#4493f8" font-weight="600">Agent skill for Claude Code, Codex, Antigravity, Cursor and more</text>
+<text x="48" y="144" font-size="52" font-weight="700" fill="#e6edf3" letter-spacing="-1">app-design-audit</text>
+<text x="48" y="188" font-size="20" fill="#9198a1">Audit, score and fix the UX of an existing web app,</text>
+<text x="48" y="216" font-size="20" fill="#9198a1">with real browser evidence and your approval first.</text>
+<rect x="48" y="244" width="142" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="119" y="266" text-anchor="middle" font-size="15" fill="#e6edf3">Accessibility</text><rect x="199.8" y="244" width="82" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="241" y="266" text-anchor="middle" font-size="15" fill="#e6edf3">Motion</text><rect x="291.4" y="244" width="125" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="354" y="266" text-anchor="middle" font-size="15" fill="#e6edf3">Consistency</text><rect x="426.0" y="244" width="116" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="484" y="266" text-anchor="middle" font-size="15" fill="#e6edf3">User flows</text>
+<rect x="600" y="32" width="368" height="276" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="624" y="66" font-size="15" font-weight="600" fill="#e6edf3">Design audit · overall score</text>
+<circle cx="694" cy="126" r="36" fill="none" stroke="#30363d" stroke-width="7"/>
+<circle cx="694" cy="126" r="36" fill="none" stroke="#f85149" stroke-width="7" stroke-linecap="round" stroke-dasharray="67.9 226.2" transform="rotate(-90 694 126)"/>
+<text x="694" y="137" text-anchor="middle" font-size="32" font-weight="600" fill="#f85149">3</text>
+<text x="694" y="188" text-anchor="middle" font-size="15" fill="#9198a1">Before fixes</text>
+<path d="M752 126 h40 m-10 -8 l10 8 l-10 8" fill="none" stroke="#9198a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="852" cy="126" r="36" fill="none" stroke="#30363d" stroke-width="7"/>
+<circle cx="852" cy="126" r="36" fill="none" stroke="#3fb950" stroke-width="7" stroke-linecap="round" stroke-dasharray="203.6 226.2" transform="rotate(-90 852 126)"/>
+<text x="852" y="137" text-anchor="middle" font-size="32" font-weight="600" fill="#3fb950">9</text>
+<text x="852" y="188" text-anchor="middle" font-size="15" fill="#9198a1">After fixes</text>
+<text x="624" y="243" font-size="15" fill="#e6edf3">Accessibility</text>
+<rect x="732" y="234" width="130" height="8" rx="4" fill="#30363d"/>
+<rect x="732" y="234" width="117" height="8" rx="4" fill="#3fb950"/>
+<rect x="732" y="234" width="65" height="8" rx="4" fill="#d29922"/>
+<text x="876" y="243" font-size="15" fill="#9198a1">5 → <tspan fill="#3fb950" font-weight="600">9</tspan></text><text x="624" y="271" font-size="15" fill="#e6edf3">Mobile</text>
+<rect x="732" y="262" width="130" height="8" rx="4" fill="#30363d"/>
+<rect x="732" y="262" width="130" height="8" rx="4" fill="#3fb950"/>
+<rect x="732" y="262" width="39" height="8" rx="4" fill="#f85149"/>
+<text x="876" y="271" font-size="15" fill="#9198a1">3 → <tspan fill="#3fb950" font-weight="600">10</tspan></text><text x="624" y="299" font-size="15" fill="#e6edf3">Motion</text>
+<rect x="732" y="290" width="130" height="8" rx="4" fill="#30363d"/>
+<rect x="732" y="290" width="130" height="8" rx="4" fill="#3fb950"/>
+<rect x="732" y="290" width="104" height="8" rx="4" fill="#d29922"/>
+<text x="876" y="299" font-size="15" fill="#9198a1">8 → <tspan fill="#3fb950" font-weight="600">10</tspan></text>
+</svg>
