@@ -18,17 +18,17 @@ Use when the user asks to be guided, says they aren't a designer, or seems unfam
 
 ## Playbook B: Authenticated pages (`auth.json`)
 
-When target routes sit behind login, create `auth.json` in `~/.cache/app-design-audit/` (never inside the project repo):
+When target routes sit behind login, create `auth.json` in `~/.cache/uxcalibre/` (never inside the project repo):
 - **Headless (preferred when test credentials were provided):** run a short Playwright script to fill the login form and call:
   ```js
-  await context.storageState({ path: `${process.env.HOME}/.cache/app-design-audit/auth.json` });
+  await context.storageState({ path: `${process.env.HOME}/.cache/uxcalibre/auth.json` });
   ```
 - **Interactive (SSO, 2FA, or local GUI available):**
   ```bash
-  npx playwright codegen --save-storage ~/.cache/app-design-audit/auth.json http://localhost:3000
+  npx playwright codegen --save-storage ~/.cache/uxcalibre/auth.json http://localhost:3000
   ```
-- Pass `--storage-state ~/.cache/app-design-audit/auth.json` to `scripts/audit.mjs`.
-- **Always delete `~/.cache/app-design-audit/auth.json` at the end of Step 4.**
+- Pass `--storage-state ~/.cache/uxcalibre/auth.json` to `scripts/audit.mjs`.
+- **Always delete `~/.cache/uxcalibre/auth.json` at the end of Step 4.**
 
 ---
 

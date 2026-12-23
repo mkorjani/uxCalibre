@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Motion & interaction evidence for the app-design-audit skill.
+// Motion & interaction evidence for the uxCalibre skill.
 //
 // Opens and closes every menu, dropdown, dialog, drawer, tab, accordion and toggle it can find,
 // watches each one frame by frame, and reports:
@@ -85,11 +85,12 @@ const FRAME_TIMES = [0, 80, 200, 400, 800, 1600, 3000]; // real ms at 10% speed 
 const LAYOUT_PROPS = /^(width|height|top|left|right|bottom|margin|padding|max-height|max-width|min-height|inset)/i;
 
 function loadDependencies() {
-  const cacheDir = path.join(os.homedir(), '.cache', 'app-design-audit');
+  const cacheDir = path.join(os.homedir(), '.cache', 'uxcalibre');
   const candidates = [
     process.env.AUDIT_NODE_MODULES ? path.resolve(process.env.AUDIT_NODE_MODULES, 'noop.js') : null,
     path.join(process.cwd(), 'noop.js'),
     path.join(cacheDir, 'noop.js'),
+    path.join(os.homedir(), '.cache', 'app-design-audit', 'noop.js'), // older installs
     '/tmp/design-audit-runner/noop.js',
     import.meta.url,
   ].filter(Boolean);
@@ -99,7 +100,7 @@ function loadDependencies() {
       return chromium;
     } catch { /* try next */ }
   }
-  console.error('Missing dependencies. Install once:\n  mkdir -p ~/.cache/app-design-audit && cd ~/.cache/app-design-audit\n  npm init -y && npm i -D playwright @axe-core/playwright\n  npx playwright install chromium');
+  console.error('Missing dependencies. Install once:\n  mkdir -p ~/.cache/uxcalibre && cd ~/.cache/uxcalibre\n  npm init -y && npm i -D playwright @axe-core/playwright\n  npx playwright install chromium');
   process.exit(1);
 }
 const chromium = loadDependencies();

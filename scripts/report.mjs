@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds the audit report for the app-design-audit skill.
+// Builds the audit report for the uxCalibre skill.
 //
 // Reads  <dir>/findings.json            (written by Claude; format in references/report-template.md)
 //        <dir>/evidence.json            (optional, from audit.mjs)

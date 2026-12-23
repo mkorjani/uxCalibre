@@ -1,5 +1,5 @@
 ---
-name: app-design-audit
+name: uxcalibre
 description: >-
   Audit an existing web app or website, as a whole or for chosen areas
   (accessibility, motion and interactions, visual polish, consistency,
@@ -10,7 +10,7 @@ description: >-
   front-end codebase. Not for greenfield app generation or backend-only reviews.
 ---
 
-# App Design Audit
+# uxCalibre
 
 Audit an existing product with real browser evidence, score it with a fixed formula, show the results in a visual report, get approval, and fix root causes safely. The person running this may not be a designer or developer: the process must feel simple, predictable and safe.
 
@@ -45,7 +45,7 @@ Audit an existing product with real browser evidence, score it with a fixed form
 
 - **Hard gate:** no code or `package.json` changes before the user approves fixes in Step 3.
 - **High signal:** never invent findings; merge duplicates by root cause; report what works well too.
-- **Restore points & secrets:** ensure a git restore point before Step 4. Keep `auth.json` in `~/.cache/app-design-audit/`, git-ignore `design-audit/` and `*.auth.json` before `git add`, and delete `auth.json` at the end.
+- **Restore points & secrets:** ensure a git restore point before Step 4. Keep `auth.json` in `~/.cache/uxcalibre/`, git-ignore `design-audit/` and `*.auth.json` before `git add`, and delete `auth.json` at the end.
 - **Visual changes are shown before they're applied** (Playbook D samples or before/after screenshots).
 
 ## Reference routing (load only what applies)
@@ -112,7 +112,7 @@ If the user names areas ("check the accessibility", "why does it feel janky?"), 
    - End with one line listing the phrases (`show me`, `explain simply`, `undo`, `skip this`, `ignore this`, `pause`).
 4. **Dependencies** (list them once, install once into the cache, outside the project). Node 18.3+:
    ```bash
-   mkdir -p ~/.cache/app-design-audit && cd ~/.cache/app-design-audit && npm init -y && npm i -D playwright @axe-core/playwright && npx playwright install chromium
+   mkdir -p ~/.cache/uxcalibre && cd ~/.cache/uxcalibre && npm init -y && npm i -D playwright @axe-core/playwright && npx playwright install chromium
    ```
    Reuse them if already in the repo or cache. If the browser download is blocked, use `AUDIT_BROWSER_PATH=/path/to/chrome`.
 5. **Reachability:** start the dev server in the background if needed (stop it at the end). If nothing can run (code, Figma or screenshots only), skip the scripts, say what can't be checked, and continue.
@@ -128,7 +128,7 @@ Status line, for example: **Step 2 of 4 · Checking** 9 pages and 14 interaction
 1. **Run the evidence scripts** (Playbook B first if pages need login):
    ```bash
    node <skill-dir>/scripts/audit.mjs http://localhost:3000 --max-pages 25 --out ./design-audit
-   #   focused page/flow: <url> --routes /cart --no-crawl · extras: --exclude /admin --color-scheme both --storage-state ~/.cache/app-design-audit/auth.json
+   #   focused page/flow: <url> --routes /cart --no-crawl · extras: --exclude /admin --color-scheme both --storage-state ~/.cache/uxcalibre/auth.json
    node <skill-dir>/scripts/motion.mjs http://localhost:3000/dashboard --routes /settings --out ./design-audit
    #   only when motion, a11y or ux is in scope, or in a full audit · faster: --no-frames · --max-triggers 5 · --viewports desktop
    ```
@@ -187,4 +187,4 @@ Status line, for example: **Step 4 of 4 · Fixing** 4 must-fixes (1 of 4 done).
 3. After each batch, tell the user exactly what to try in the app ("Open the menu on your phone: it should slide in and close with Escape"). Offer to commit, with the finding IDs in the message.
 4. **Verify:** run the project's typecheck, lint, affected tests and production build. Re-run `audit.mjs` and `motion.mjs` into `design-audit/after/`. Look at the new filmstrips and screenshots, and re-walk the fixed flows at 375, 768 and 1440 px, with reduced motion, themes and languages.
 5. Update each finding's `status` in `findings.json` (`fixed`, `partial`, `deferred`, `wontfix`), re-run `report.mjs` (it shows before → after scores), and send the finish message: score before → after, what was fixed, what's left, one suggested next step.
-6. **Clean up:** delete `~/.cache/app-design-audit/auth.json` if you created it, stop any dev server you started, and set `progress.json` to done.
+6. **Clean up:** delete `~/.cache/uxcalibre/auth.json` if you created it, stop any dev server you started, and set `progress.json` to done.

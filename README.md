@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
-  <img src=".github/assets/banner-light.svg" alt="app-design-audit: audit, score and fix the UX of an existing web app. Example: score 3 before fixes, 9 after." width="100%">
+  <img src=".github/assets/banner-light.svg" alt="uxCalibre: audit, score and fix the UX of an existing web app. Example: score 3 before fixes, 9 after." width="100%">
 </picture>
 
 <br>
@@ -18,7 +18,7 @@
 
 <br>
 
-Most design reviews are opinions. **app-design-audit** opens your running app in a real browser and collects proof: screenshots at three sizes, WCAG checks, every menu and dialog recorded frame by frame, and an inventory of every color, font size and button style in use. It walks your users' main tasks, scores the app with a fixed formula, and fixes only what you approve.
+Most design reviews are opinions. **uxCalibre** opens your running app in a real browser and collects proof: screenshots at three sizes, WCAG checks, every menu and dialog recorded frame by frame, and an inventory of every color, font size and button style in use. It walks your users' main tasks, scores the app with a fixed formula, and fixes only what you approve.
 
 <table>
 <tr>
@@ -48,7 +48,7 @@ Restore point before every fix, visual samples before design changes, `undo` at 
 Run this in a terminal, then pick your AI tool when asked:
 
 ```bash
-npx skills add mkorjani/app-design-audit -g
+npx skills add mkorjani/uxcalibre -g
 ```
 
 That's it. Works with Claude Code, OpenAI Codex, Google Antigravity, Cursor, GitHub Copilot, Gemini CLI and other tools that support [Agent Skills](https://agentskills.io). You need [Node.js](https://nodejs.org) 18.3 or newer. On the first audit, the skill asks to set up its browser tools.
@@ -57,7 +57,7 @@ That's it. Works with Claude Code, OpenAI Codex, Google Antigravity, Cursor, Git
 <summary>Prefer to copy the folder yourself?</summary>
 <br>
 
-Put this repository's folder in your tool's skills folder, so you end up with `…/skills/app-design-audit/SKILL.md`:
+Put this repository's folder in your tool's skills folder, so you end up with `…/skills/uxcalibre/SKILL.md`:
 
 | Tool | Folder |
 |---|---|
@@ -75,7 +75,7 @@ Restart your tool if the skill doesn't show up.
 Open your app's folder in your AI tool and say:
 
 ```text
-Audit this app with app-design-audit
+Audit this app with uxcalibre
 ```
 
 It asks what it needs: the main things your users do, and how to start the app. Or say what worries you:

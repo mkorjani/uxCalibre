@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// Evidence collector for the app-design-audit skill.
+// Evidence collector for the uxCalibre skill.
 // Requires Node 18.3+ and:
 //   npm i -D playwright @axe-core/playwright && npx playwright install chromium
 // Usage:
 //   node audit.mjs <baseUrl> [--max-pages 25] [--no-crawl] [--out ./design-audit]
 //        [--routes /a,/b] [--exclude /admin,/debug] [--color-scheme light|dark|both]
-//        [--storage-state ~/.cache/app-design-audit/auth.json] [--settle-ms 3000]
+//        [--storage-state ~/.cache/uxcalibre/auth.json] [--settle-ms 3000]
 
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -87,13 +87,14 @@ if (!['light', 'dark', 'both'].includes(colorSchemeOpt)) {
 }
 
 // Resolve playwright and @axe-core/playwright from AUDIT_NODE_MODULES, CWD,
-// the persistent cache folder (~/.cache/app-design-audit), /tmp fallback, or this script's folder.
+// the persistent cache folder (~/.cache/uxcalibre), /tmp fallback, or this script's folder.
 function loadDependencies() {
-  const cacheDir = path.join(os.homedir(), '.cache', 'app-design-audit');
+  const cacheDir = path.join(os.homedir(), '.cache', 'uxcalibre');
   const candidates = [
     process.env.AUDIT_NODE_MODULES ? path.resolve(process.env.AUDIT_NODE_MODULES, 'noop.js') : null,
     path.join(process.cwd(), 'noop.js'),
     path.join(cacheDir, 'noop.js'),
+    path.join(os.homedir(), '.cache', 'app-design-audit', 'noop.js'), // older installs
     '/tmp/design-audit-runner/noop.js',
     import.meta.url,
   ].filter(Boolean);
@@ -111,7 +112,7 @@ function loadDependencies() {
   }
   console.error(
     'Missing dependencies. Install them once in the persistent cache folder:\n' +
-    '  mkdir -p ~/.cache/app-design-audit && cd ~/.cache/app-design-audit\n' +
+    '  mkdir -p ~/.cache/uxcalibre && cd ~/.cache/uxcalibre\n' +
     '  npm init -y && npm i -D playwright @axe-core/playwright\n' +
     '  npx playwright install chromium'
   );
