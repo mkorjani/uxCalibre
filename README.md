@@ -20,7 +20,7 @@
 
 Point it at your running app, whole or just the areas you care about: accessibility, motion, visual polish, consistency, usability and flows, navigation, mobile, speed and content. It collects proof (screenshots, WCAG checks, menus and dialogs recorded frame by frame), walks your users' main tasks, and scores each area with a fixed formula. You get a visual report, then it fixes only what you approve, most important first.
 
-For existing products only, not new apps or backend code.
+For apps and sites that already run. It doesn't create new apps or review backend-only code.
 
 <table>
 <tr>
