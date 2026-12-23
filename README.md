@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
-  <img src=".github/assets/banner-light.svg" alt="uxCalibre: audit, score and fix the UI/UX of an existing web app. Example: score 3 before fixes, 9 after." width="100%">
+  <img src=".github/assets/banner-light.svg" alt="uxCalibre: audit, score and fix the UI/UX of your app, with real browser evidence and your approval first. Example: score 3 before fixes, 9 after." width="100%">
 </picture>
 
 <br>
