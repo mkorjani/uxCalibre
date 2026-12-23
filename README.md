@@ -16,11 +16,11 @@
 
 </div>
 
-Audit an existing web app or website, as a whole or for chosen areas (accessibility, motion and interactions, visual polish, consistency, usability and flows, navigation, mobile, speed, content), with real browser evidence, scores and a visual report, then fix approved issues in priority order. Use when asked to audit, review, critique, polish, score, run a WCAG or heuristic check, or "fix the UX/UI" of an existing product, page, flow, or front-end codebase. Not for greenfield app generation or backend-only reviews.
+**uxCalibre** is a skill for AI coding tools (Claude Code, Codex, Antigravity and others). It audits your existing web app in a real browser, scores it, and fixes what you approve.
 
-<br>
+Point it at your running app, whole or just the areas you care about: accessibility, motion, visual polish, consistency, usability and flows, navigation, mobile, speed and content. It collects proof (screenshots, WCAG checks, menus and dialogs recorded frame by frame), walks your users' main tasks, and scores each area with a fixed formula. You get a visual report, then it fixes only what you approve, most important first.
 
-**uxCalibre** opens your running app in a real browser and collects proof: screenshots at three sizes, WCAG checks, every menu and dialog recorded frame by frame, and an inventory of every color, font size and button style in use. It walks your users' main tasks, scores the app with a fixed formula, and fixes only what you approve.
+For existing products only, not new apps or backend code.
 
 <table>
 <tr>
