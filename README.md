@@ -16,6 +16,8 @@
 
 </div>
 
+Audit an existing web app or website, as a whole or for chosen areas (accessibility, motion and interactions, visual polish, consistency, usability and flows, navigation, mobile, speed, content), with real browser evidence, scores and a visual report, then fix approved issues in priority order. Use when asked to audit, review, critique, polish, score, run a WCAG or heuristic check, or "fix the UX/UI" of an existing product, page, flow, or front-end codebase. Not for greenfield app generation or backend-only reviews.
+
 <br>
 
 Most design reviews are opinions. **uxCalibre** opens your running app in a real browser and collects proof: screenshots at three sizes, WCAG checks, every menu and dialog recorded frame by frame, and an inventory of every color, font size and button style in use. It walks your users' main tasks, scores the app with a fixed formula, and fixes only what you approve.
