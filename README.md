@@ -22,28 +22,9 @@ Point it at your running app, whole or just the areas you care about: accessibil
 
 For apps and sites that already run. It doesn't create new apps or review backend-only code.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Evidence, not opinions**<br>
-Every issue says how it's known: measured by a script, seen in the app, or not yet verified.
-
-</td>
-<td width="33%" valign="top">
-
-**Scores you can compare**<br>
-A fixed formula calculates the scores, so the before and after numbers mean something.
-
-</td>
-<td width="33%" valign="top">
-
-**Nothing changes without you**<br>
-Restore point before every fix, visual samples before design changes, `undo` at any time.
-
-</td>
-</tr>
-</table>
+- **Evidence, not opinions.** Every issue says how it's known: measured by a script, seen in the app, or not yet verified.
+- **Scores you can compare.** A fixed formula calculates the scores, so the before and after numbers mean something.
+- **Nothing changes without you.** Restore point before every fix, visual samples before design changes, `undo` at any time.
 
 ## Install
 
