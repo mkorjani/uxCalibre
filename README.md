@@ -16,7 +16,7 @@
 
 </div>
 
-**uxCalibre** is a skill for AI coding tools (Claude Code, Codex, Antigravity and others). It audits your existing web app in a real browser, scores it, and fixes what you approve.
+**uxCalibre** is a skill for AI coding tools (Claude Code, Codex, Antigravity and others) that audits your existing web app in a real browser, scores it, and fixes what you approve.
 
 Point it at your running app, whole or just the areas you care about: accessibility, motion, visual polish, consistency, usability and flows, navigation, mobile, speed and content. It collects proof (screenshots, WCAG checks, menus and dialogs recorded frame by frame), walks your users' main tasks, and scores each area with a fixed formula. You get a visual report, then it fixes only what you approve, most important first.
 
