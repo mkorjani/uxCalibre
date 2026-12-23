@@ -20,7 +20,7 @@ Audit an existing web app or website, as a whole or for chosen areas (accessibil
 
 <br>
 
-Most design reviews are opinions. **uxCalibre** opens your running app in a real browser and collects proof: screenshots at three sizes, WCAG checks, every menu and dialog recorded frame by frame, and an inventory of every color, font size and button style in use. It walks your users' main tasks, scores the app with a fixed formula, and fixes only what you approve.
+**uxCalibre** opens your running app in a real browser and collects proof: screenshots at three sizes, WCAG checks, every menu and dialog recorded frame by frame, and an inventory of every color, font size and button style in use. It walks your users' main tasks, scores the app with a fixed formula, and fixes only what you approve.
 
 <table>
 <tr>
